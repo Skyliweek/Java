@@ -3,8 +3,8 @@
 (включительно), если да – вернуть true, в противном случае –
 false*/
 public static void main(String args[]){
-    int a = 43;
-    int b = -33;
+    int a = 5;
+    int b = 7;
     int sum = a+b;
     boolean result = (sum<=20 && sum >= 10);
     System.out.println(result);
